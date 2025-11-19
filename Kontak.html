@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Hope</title>
+    <link rel="stylesheet" href="assets/css/contact.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logoContent">
+            <a href="#" class="logo"><img src="assets/image/logo.kedaihope.png" alt=""></a>
+            <h1 class="logoname">Kedai Hope</h1>
+        </div>
+
+        <nav>
+            <ul class="navbar-nav">
+                <a href="Home.html">Beranda</a>
+                <a href="Tentangkami.html">Tentang Kami</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Kontak.html">Kontak</a>
+            </ul>
+        </nav>
+         <div class="navbar-extra">
+            <a href="#" id="search"><i data-feather="search"></i></a>
+            <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="Login.html" id="user"><i data-feather="user"></i></a>
+            <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+    </header>
+
+  <!-- Bagian Kontak -->
+  <section class="contact-section">
+    <h2>Hubungi Kami</h2>
+    <p>Butuh bantuan atau ingin memesan? Silakan hubungi kami melalui form di bawah ini.</p>
+
+    <div class="contact-container">
+      <!-- Formulir -->
+      <form action="#" method="post" class="contact-form">
+        <label for="name">Nama Lengkap</label>
+        <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="Masukkan email Anda" required>
+
+        <label for="message">Pesan</label>
+        <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+
+        <button type="submit">Kirim Pesan</button>
+      </form>
+
+      <!-- Informasi Kontak -->
+      <div class="contact-info">
+        <h3>Informasi Kontak</h3>
+        <p><strong>Alamat:</strong> Jl. Raya Garut No. 45, Garut Kota</p>
+        <p><strong>Telepon:</strong> 0821-1234-5678</p>
+        <p><strong>Email:</strong> info@kedaihope.com</p>
+        <p><strong>Jam Operasional:</strong><br>Senin - Minggu: 09.00 - 22.00</p>
+      </div>
+    </div>
+  </section>
+
+ <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h2 class="logo">Kedai <span>Hope</span></h2>
+      <p>Tempat bertemu, bercerita, dan menemukan inspirasi baru dengan secangkir kopi dan dimsum hangat.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Product</h3>
+      <ul>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Spesial</a></li>
+        <li><a href="#">Paket Hemat</a></li>
+        <li><a href="#">Catering</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Tentang Kami</a></li>
+        <li><a href="#">Hubungi Kami</a></li>
+        <li><a href="#">Informasi Nutrisi</a></li>
+        <li><a href="#">Allergen Info</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">Cerita Kami</a></li>
+        <li><a href="#">Karier</a></li>
+        <li><a href="#">Ketentuan Layanan</a></li>
+        <li><a href="#">Kebijakan Privasi</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Kedai Hope | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script>
+      feather.replace();
+    </script>
+    <script>const navbarNav = document.querySelector
+('.navbar-nav');
+
+document.querySelector('#hamburger-menu').
+onclick = () => {
+    navbarNav.classList.toggle('active');
+}; </script>
+</body>
+</html>

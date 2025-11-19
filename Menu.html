@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Hope</title>
+    <link rel="stylesheet" href="assets/css/Menu.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logoContent">
+            <a href="#" class="logo"><img src="assets/image/logo.kedaihope.png" alt=""></a>
+            <h1 class="logoname">Kedai Hope</h1>
+        </div>
+
+        <nav>
+            <ul class="navbar-nav">
+                <a href="Home.html">Beranda</a>
+                <a href="Tentangkami.html">Tentang Kami</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Kontak.html">Kontak</a>
+            </ul>
+        </nav>
+         <div class="navbar-extra">
+            <a href="#" id="search"><i data-feather="search"></i></a>
+            <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="Login.html" id="user"><i data-feather="user"></i></a>
+            <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+    </header>
+   <section class="menu-section">
+        <h2 class="menu-title">Our Menu</h2>
+
+        <div class="menu-category">
+            <h3>Coffee & Dimsum</h3>
+            <span class="line"></span>
+        </div>
+
+        <!-- Tombol Kategori -->
+        <div class="category-buttons">
+            <button id="btn-minuman" class="active">Minuman</button>
+            <button id="btn-makanan">Makanan</button>
+        </div>
+
+        <!-- MENU MINUMAN -->
+        <div class="menu-container" id="minuman">
+            <!-- Tambahkan menu minuman seperti sebelumnya -->
+            <div class="menu-card">
+                <img src="assets/image/Kopi_susu_hope (2).png" alt="">
+                <h4>Kopi Susu Hope</h4>
+                <p>Kopi hitam pekat dengan aroma khas.</p>
+                <div class="menu-bottom">
+                    <span class="price">Rp 17.000</span>
+                    <button class="buy-btn">Tambah</button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="assets/image/kopsu_gulaaren (3).png" alt="">
+                <h4>Kopi Susu Gula Aren</h4>
+                <p>Kopi susu dengan foam lembut di atasnya.</p>
+                <div class="menu-bottom">
+                    <span class="price">Rp 17.000</span>
+                    <button class="buy-btn">Tambah</button>
+                </div>
+            </div>
+            <div class="menu-card">
+              <img src="assets/image/Hazelnut_latte.png" alt="Hazelnut_latte">
+              <h4>Hazelnut Latte</h4>
+              <p>Kopi susu dengan foam lembut di atasnya.</p>
+              <div class="menu-bottom">
+                <span class="price">Rp 18.000</span>
+                <button class="buy-btn">Tambah</button>
+              </div>
+            </div>
+            <div class="menu-card">
+              <img src="assets/image/caramel_latte.png" alt="caramel_latte">
+              <h4>Caramel Latte</h4>
+              <p>Kopi susu dengan foam lembut di atasnya.</p>
+              <div class="menu-bottom">
+                <span class="price">Rp 18.000</span>
+                <button class="buy-btn">Tambah</button>
+              </div>
+            </div>
+          </div>
+
+    <div class="menu-container hidden" id="makanan">
+            <div class="menu-card">
+                <img src="assets/image/siomay ayam.png" alt="">
+                <h4>Siomay Ayam</h4>
+                <p>Dimsum isi ayam lembut dengan saus khas.</p>
+                <div class="menu-bottom">
+                    <span class="price">Rp 15.000</span>
+                    <button class="buy-btn">Tambah</button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="assets/image/siomay udang.png" alt="">
+                <h4>Siomay Udang</h4>
+                <p>Rasa udang segar dengan kulit yang lembut.</p>
+                <div class="menu-bottom">
+                    <span class="price">Rp 15.000</span>
+                    <button class="buy-btn">Tambah</button>
+                </div>
+            </div>
+    <div class="menu-card">
+      <img src="assets/image/LKT udang.png" alt="Lumpia">
+      <h4>Lumpia Udang</h4>
+      <p>Gurih dan renyah, isi udang & sayur.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 15.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/nori.png" alt="Nori">
+      <h4>Dimsum Nori</h4>
+      <p>Udang dibungkus rumput laut dengan cita rasa gurih.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 15.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+  </div>
+  
+<div id="cart-modal" class="cart-modal">
+  <div class="cart-content">
+    <h2>Keranjang</h2>
+    <ul id="cart-items"></ul>
+    <div class="cart-total">
+      Total: <span id="cart-total">Rp 0</span>
+    </div>
+    <div class="cart-buttons">
+      <button id="checkout-btn">Pesan Sekarang</button>
+      <button id="close-cart">Tutup</button>
+    </div>
+  </div>
+</div>
+
+<!-- Popup Pembayaran -->
+<div id="payment-modal" class="payment-modal">
+  <div class="payment-content">
+    <h2>Pembayaran QRIS</h2>
+    <img src="assets/image/qriss.jpg" alt="QRIS" class="qris-image">
+    <p>Silakan lakukan pembayaran melalui QRIS di atas.</p>
+    <button id="done-payment" class="payment-done">Selesai Bayar</button>
+  </div>
+</div>
+
+<!-- Popup Terima Kasih -->
+<div id="thanks-modal" class="thanks-modal">
+  <div class="thanks-content">
+    <h2>Terima kasih!</h2>
+    <p>Pembayaran anda sedang diproses 😊</p>
+  </div>
+</div>
+     <main>
+</section>
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h2 class="logo">Kedai <span>Hope</span></h2>
+      <p>Tempat bertemu, bercerita, dan menemukan inspirasi baru dengan secangkir kopi dan dimsum hangat.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Product</h3>
+      <ul>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Spesial</a></li>
+        <li><a href="#">Paket Hemat</a></li>
+        <li><a href="#">Catering</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Tentang Kami</a></li>
+        <li><a href="#">Hubungi Kami</a></li>
+        <li><a href="#">Informasi Nutrisi</a></li>
+        <li><a href="#">Allergen Info</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">Cerita Kami</a></li>
+        <li><a href="#">Karier</a></li>
+        <li><a href="#">Ketentuan Layanan</a></li>
+        <li><a href="#">Kebijakan Privasi</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Kedai Hope | All Rights Reserved</p>
+  </div>
+</footer>
+
+<script>
+      feather.replace();
+    </script>
+    <script>const navbarNav = document.querySelector
+('.navbar-nav');
+
+document.querySelector('#hamburger-menu').
+onclick = () => {
+    navbarNav.classList.toggle('active');
+}; </script>
+
+<script src="assets/js/menu.js"></script>
+</body>
+</html>

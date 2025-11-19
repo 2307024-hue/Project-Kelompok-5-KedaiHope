@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kedai Hope - Login</title>
+  <link rel="stylesheet" href="assets/css/login.css" />
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <img src="assets/image/logo.kedaihope.png" alt="Logo Kedai Hope" class="logo">
+
+      <!-- LOGIN FORM -->
+      <form id="loginForm" class="form active">
+        <input type="text" placeholder="Email" required />
+        <input type="password" placeholder="Kata Sandi" required />
+        <button type="submit">Masuk</button>
+        <div class="helper">
+          <a href="#" id="toForgot">Lupa password?</a>
+        </div>
+        <div class="footer-links">
+          <p>Belum punya akun? <a href="#" id="toRegister">Daftar</a></p>
+        </div>
+      </form>
+
+      <!-- REGISTER FORM -->
+      <form id="registerForm" class="form">
+        <input type="text" placeholder="Nama Lengkap" required />
+        <input type="email" placeholder="Email" required />
+        <input type="password" placeholder="Kata Sandi" required />
+        <input type="password" placeholder="Konfirmasi Kata Sandi" required />
+        <button type="submit">Daftar</button>
+        <div class="footer-links">
+          <p>Sudah punya akun? <a href="#" id="toLogin1">Masuk</a></p>
+        </div>
+      </form>
+
+      <!-- FORGOT PASSWORD FORM -->
+      <form id="forgotForm" class="form">
+        <p class="subtitle">Masukkan email kamu untuk atur ulang kata sandi.</p>
+        <input type="email" placeholder="Email" required />
+        <button type="submit">Kirim Tautan Reset</button>
+        <div class="footer-links">
+          <p><a href="#" id="toLogin2">Kembali ke Login</a></p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="assets/js/login.js"></script>
+</body>
+</html>
+

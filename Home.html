@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Hope</title>
+    <link rel="stylesheet" href="assets/css/Home.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="logoContent">
+            <a href="#" class="logo"><img src="assets/image/logo.kedaihope.png" alt=""></a>
+            <h1 class="logoname">Kedai Hope</h1>
+        </div>
+
+        <nav>
+            <ul class="navbar-nav">
+                <a href="Home.html">Beranda</a>
+                <a href="Tentangkami.html">Tentang Kami</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Kontak.html">Kontak</a>
+            </ul>
+        </nav>
+         <div class="navbar-extra">
+            <a href="#" id="search"><i data-feather="search"></i></a>
+            <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+            <a href="Login.html" id="user"><i data-feather="user"></i></a>
+            <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+        </div>
+    </header>
+
+    <div id="cart-modal" class="cart-modal">
+  <div class="cart-content">
+    <h2>Keranjang</h2>
+    <ul id="cart-items"></ul>
+    <div class="cart-total">
+      Total: <span id="cart-total">Rp 0</span>
+    </div>
+    <div class="cart-buttons">
+      <button id="checkout-btn">Pesan Sekarang</button>
+      <button id="close-cart">Tutup</button>
+    </div>
+  </div>
+</div>
+
+<!-- Popup Pembayaran -->
+<div id="payment-modal" class="payment-modal">
+  <div class="payment-content">
+    <h2>Pembayaran QRIS</h2>
+    <img src="assets/image/qris.png" alt="QRIS" class="qris-image">
+    <p>Silakan lakukan pembayaran melalui QRIS di atas.</p>
+    <button id="done-payment">Selesai Bayar</button>
+  </div>
+</div>
+
+<!-- Popup Terima Kasih -->
+<div id="thanks-modal" class="thanks-modal">
+  <div class="thanks-content">
+    <h2>Terima kasih!</h2>
+    <p>Pembayaran anda sedang diproses 😊</p>
+  </div>
+</div>
+        <section class="hero">
+        <div class="hero-content">
+            <h1>Hope | Kedai Kecil <br>Penuh Harapan <br> <span> Coffee & Dimsum</span></h1>
+            <p>Tempat bertemu, bercerita, dan <br>menemukan inspirasi baru.</p>
+            <div class="buttons">
+                <a href="Menu.html" class="order-btn">Order now</a>
+            </div>
+            <div class="social-icons">
+              <a href="#" id="twitter"><i data-feather="twitter"></i></a>
+              <a href="#" id="instagram"><i data-feather="instagram"></i></a>
+              <a href="#" id="email"><i data-feather="mail"></i></a>
+              <a href="#" id="facebook"><i data-feather="facebook"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Tentang Kami Section ===== -->
+<section class="about-section" id="tentangkami">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="assets/image/kedai2.jpg" alt="Kopi dan Dimsum Kedai Hope">
+      <img src="assets/image/kedai3.jpg" alt="Kopi dan Dimsum Kedai Hope">
+    </div>
+    <div class="about-content">
+      <h2>Tentang Kami</h2>
+      <p>
+        <strong>Kedai Hope</strong> adalah tempat yang menghadirkan kehangatan dalam setiap tegukan kopi dan rasa nyaman di setiap gigitan dimsum.
+        Berdiri sejak tahun <strong>2023</strong>, kami berkomitmen memberikan cita rasa terbaik dengan bahan berkualitas dan pelayanan yang ramah.
+      </p>
+      <p>
+        Nama “<strong>Hope</strong>” melambangkan harapan — bahwa setiap pelanggan yang datang akan menemukan secercah semangat baru untuk melanjutkan hari.
+      </p>
+      <a href="Tentangkami.html" class="btn-more">Kenali Lebih Dalam</a>
+    </div>
+  </div>
+</section>
+
+    
+  <!-- Kategori Coffee -->
+ <section class="menu-section" id="menu">
+  <h2 class="menu-title">Our Menu</h2>
+
+  <div class="menu-category">
+    <h3>Coffee & Dimsum</h3>
+    <span class="line"></span>
+  </div>
+
+  <div class="menu-container">
+    <div class="menu-card">
+      <img src="assets/image/Kopi_susu_hope (2).png" alt="Kopi_susu_hope">
+      <h4>Kopi Susu Hope</h4>
+      <p>Kopi hitam pekat dengan aroma khas.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 17.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/kopsu_gulaaren (3).png" alt="kopsu_gulaaren">
+      <h4>Kopi Susu Gula Aren</h4>
+      <p>Kopi susu dengan foam lembut di atasnya.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 17.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+    <div class="menu-card">
+      <img src="assets/image/Hazelnut_latte.png" alt="Hazelnut_latte">
+      <h4>Hazelnut Latte</h4>
+      <p>Kopi susu dengan foam lembut di atasnya.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 18.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/caramel_latte.png" alt="caramel_latte">
+      <h4>Caramel Latte</h4>
+      <p>Kopi susu dengan foam lembut di atasnya.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 18.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/siomay ayam.png" alt="Siomay">
+      <h4>Siomay Ayam</h4>
+      <p>Dimsum isi ayam lembut dengan saus khas.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 15.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/siomay udang.png" alt="Siomay">
+      <h4>Siomay Udang</h4>
+      <p>Rasa udang segar berpadu kulit dimsum lembut.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 15.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/LKT udang.png" alt="Lumpia">
+      <h4>Lumpia Udang</h4>
+      <p>Gurih dan renyah, isi udang & sayur.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 15.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+
+    <div class="menu-card">
+      <img src="assets/image/nori.png" alt="Nori">
+      <h4>Dimsum Nori</h4>
+      <p>Udang dibungkus rumput laut dengan cita rasa gurih.</p>
+      <div class="menu-bottom">
+        <span class="price">Rp 15.000</span>
+        <button class="buy-btn">Tambah</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+   <section class="location-section">
+    <div class="location-text">
+      <h2>Our Location</h2>
+      <p>
+        Kedai Hope hadir di pusat kota untuk kamu yang ingin menikmati kopi dan dimsum dengan suasana nyaman. 
+        Kami selalu siap menyajikan cita rasa terbaik dan pelayanan hangat.
+      </p>
+    </div>
+
+    <div class="location-map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6922.650626998054!2d107.89712917408966!3d-7.213874915733991!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68b17f2ff1dc69%3A0xff24c3e77c2019c6!2sKedai%20Hope!5e1!3m2!1sid!2sid!4v1760585364741!5m2!1sid!2sid" 
+        width="500"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </section>
+
+  <footer class="footer">
+  <div class="footer-container">
+    <div class="footer-section about">
+      <h2 class="logo">Kedai <span>Hope</span></h2>
+      <p>Tempat bertemu, bercerita, dan menemukan inspirasi baru dengan secangkir kopi dan dimsum hangat.</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Product</h3>
+      <ul>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Spesial</a></li>
+        <li><a href="#">Paket Hemat</a></li>
+        <li><a href="#">Catering</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Tentang Kami</a></li>
+        <li><a href="#">Hubungi Kami</a></li>
+        <li><a href="#">Informasi Nutrisi</a></li>
+        <li><a href="#">Allergen Info</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Company</h3>
+      <ul>
+        <li><a href="#">Cerita Kami</a></li>
+        <li><a href="#">Karier</a></li>
+        <li><a href="#">Ketentuan Layanan</a></li>
+        <li><a href="#">Kebijakan Privasi</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Kedai Hope | All Rights Reserved</p>
+  </div>
+</footer>
+</body>
+<script src="assets/js/script.js"></script>
+</html>

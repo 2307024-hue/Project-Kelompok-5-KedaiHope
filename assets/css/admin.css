@@ -1,0 +1,232 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    display: flex;
+}
+
+    /* Sidebar */
+    .sidebar {
+      width: 240px;
+      background: #713918;
+      color: #fff;
+      height: 100vh;
+      padding: 20px 10px;
+      transition: width 0.3s ease;
+      position: relative;
+    }
+
+    .sidebar.minimize {
+      width: 80px;
+    }
+
+    /* Logo */
+    .logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo img {
+      width: 60px;
+    }
+
+    /* Hamburger button */
+    .hamburger {
+      position: absolute;
+      top: 15px;
+      right: -18px;
+      width: 35px;
+      height: 35px;
+      background: #713918;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 3px solid #fff;
+    }
+
+    .hamburger i {
+      color: #fff;
+      font-size: 18px;
+    }
+
+    /* Menu */
+    .menu {
+      margin-top: 30px;
+    }
+
+    .menu a {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      padding: 12px;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .sidebar.minimize .menu a span {
+      display: none;
+    }
+
+    .sidebar.minimize .menu a {
+      justify-content: center;
+    }
+
+    /* Logout */
+    .logout {
+      margin-top: 30px;
+      padding: 12px;
+      background: #fff;
+      color: #b52424;
+      text-align: center;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      font-weight: bold;
+    }
+
+    .sidebar.minimize .logout span {
+      display: none;
+    }
+
+/* Menu Sidebar */
+.menu a,
+.logout {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  font-size: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Ikon */
+.menu a i,
+.logout i {
+  font-size: 18px;
+}
+
+/* Hover Zoom (membesar sedikit) */
+.menu a:hover,
+.logout:hover {
+  background: #a17254; /* warna lebih terang dari sidebar */
+  transform: scale(1.07); /* efek zoom */
+  border-radius: 8px;
+}
+
+/* Active klik */
+.menu a.active {
+  background: #a55a2a; /* warna aktif */
+  transform: scale(1.07);
+  border-radius: 8px;
+}
+
+/* CONTENT AREA */
+.content {
+  flex: 1;
+  padding: 30px;
+  transition: margin-left 0.3s ease;
+}
+
+.content.minimize {
+  margin-left: 0;    /* posisi ketika sidebar minimize */
+}
+
+
+.content h1 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.card i {
+  font-size: 35px;
+  color: #713918;
+}
+
+.card .info h3 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+.card .info p {
+  margin: 0;
+  color: #666;
+}
+/* WRAPPER CONTENT */
+.topbar {
+  background: #fff;
+  padding: 20px 10px;
+  border-radius: 15px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+  margin: 20px;
+  width: calc(100% - 60px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* TITLE */
+.topbar h1 {
+  font-size: 22px;
+  color: #333;
+  margin: 0;
+  font-weight: 600;
+  
+}
+
+/* PROFILE */
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: #444;
+}
+
+/* AVATAR */
+.avatar {
+  width: 38px;
+  height: 38px;
+  background: #713918;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+}
